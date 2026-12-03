@@ -1,0 +1,1 @@
+import{r as e,t}from"./prefetch3d-BNn_wJl5.js";export{t as dropPrefetched,e as preload3d};
