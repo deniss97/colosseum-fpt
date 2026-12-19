@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Colosseum: Feather, Platan, Thicket</title>
+    <link rel="icon" href="data:," />
+    <!--
+      2026-12-07 (F2, the critics ЗГ-4: seconds of an empty dark-red page before the script came): the page's own first
+      sign, plain CSS before any script — the game's name over the black sun of the loading screen (ui/loading/BlackSun.ts),
+      breathing. main.ts lifts it once Phaser has drawn its first frame. The fonts are asked for at once beside the script
+      (vite.config.ts fontPreloadPlugin: <link rel="preload">).
+    -->
+    <style>
+      html, body { margin: 0; height: 100%; background: #1a0505; }
+      #boot-splash { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4vh; background: radial-gradient(ellipse at 50% 55%, #3a0c08 0%, #1a0505 70%); z-index: 10; transition: opacity 0.4s ease; pointer-events: none; }
+      #boot-splash.gone { opacity: 0; }
+      #boot-splash .boot-sun { width: 18vmin; height: 18vmin; border-radius: 50%; background: #050203; box-shadow: 0 0 0 0.6vmin #0b0507, 0 0 3vmin 1.4vmin rgba(120, 170, 255, 0.55), 0 0 9vmin 4vmin rgba(70, 110, 220, 0.3); animation: boot-breathe 2.4s ease-in-out infinite; }
+      #boot-splash .boot-title { color: #d8b46a; font: 600 3.4vmin Georgia, 'Times New Roman', serif; letter-spacing: 0.2em; text-transform: uppercase; text-align: center; text-shadow: 0 2px 6px #000; padding: 0 4vw; }
+      @keyframes boot-breathe { 0%, 100% { transform: scale(1); box-shadow: 0 0 0 0.6vmin #0b0507, 0 0 3vmin 1.4vmin rgba(120, 170, 255, 0.55), 0 0 9vmin 4vmin rgba(70, 110, 220, 0.3); } 50% { transform: scale(1.04); box-shadow: 0 0 0 0.6vmin #0b0507, 0 0 4vmin 2vmin rgba(140, 190, 255, 0.7), 0 0 13vmin 6vmin rgba(70, 110, 220, 0.4); } }
+      @media (prefers-reduced-motion: reduce) { #boot-splash .boot-sun { animation: none; } }
+    </style>
+    <script type="module" crossorigin src="/colosseum-fpt/assets/main-CN7J_J16.js"></script>
+    <link rel="modulepreload" crossorigin href="/colosseum-fpt/assets/rolldown-runtime-hePW80VL.js">
+    <link rel="modulepreload" crossorigin href="/colosseum-fpt/assets/modulepreload-polyfill-P2Xu9kJm.js">
+    <link rel="modulepreload" crossorigin href="/colosseum-fpt/assets/render-DcMIou9A.js">
+    <link rel="modulepreload" crossorigin href="/colosseum-fpt/assets/tester-S74rQgqm.js">
+    <link rel="modulepreload" crossorigin href="/colosseum-fpt/assets/balance-BZFgNljn.js">
+    <link rel="modulepreload" crossorigin href="/colosseum-fpt/assets/chronicle-DLoTwvod.js">
+    <link rel="modulepreload" crossorigin href="/colosseum-fpt/assets/hints-ClVW5E2k.js">
+    <link rel="modulepreload" crossorigin href="/colosseum-fpt/assets/worldMap-GpGl9kqI.js">
+    <link rel="modulepreload" crossorigin href="/colosseum-fpt/assets/transit-BpWIq4Gr.js">
+    <link rel="modulepreload" crossorigin href="/colosseum-fpt/assets/abilities-DBEHLgv6.js">
+    <link rel="modulepreload" crossorigin href="/colosseum-fpt/assets/pageObjectives-B2-A381h.js">
+    <link rel="modulepreload" crossorigin href="/colosseum-fpt/assets/ids-C6uqvjtT.js">
+    <link rel="modulepreload" crossorigin href="/colosseum-fpt/assets/arena-fE2rYfBX.js">
+    <link rel="modulepreload" crossorigin href="/colosseum-fpt/assets/mentorHall-B5dM6DYg.js">
+    <link rel="modulepreload" crossorigin href="/colosseum-fpt/assets/room3d-BY0SLNqj.js">
+    <link rel="modulepreload" crossorigin href="/colosseum-fpt/assets/wind3d-cwDLu3C5.js">
+    <link rel="modulepreload" crossorigin href="/colosseum-fpt/assets/units3d-AVq9duQ9.js">
+    <link rel="modulepreload" crossorigin href="/colosseum-fpt/assets/config-Zgt8laDG.js">
+    <link rel="modulepreload" crossorigin href="/colosseum-fpt/assets/sites-COaCEEr7.js">
+    <link rel="modulepreload" crossorigin href="/colosseum-fpt/assets/scars-Ba8Abz4B.js">
+    <link rel="modulepreload" crossorigin href="/colosseum-fpt/assets/boons-Bpfp2s7F.js">
+    <link rel="modulepreload" crossorigin href="/colosseum-fpt/assets/Champion-DCoCOle9.js">
+    <link rel="modulepreload" crossorigin href="/colosseum-fpt/assets/World-Bbuypd_O.js">
+    <link rel="modulepreload" crossorigin href="/colosseum-fpt/assets/eventPasses-DIHPhzo1.js">
+    <link rel="modulepreload" crossorigin href="/colosseum-fpt/assets/viewPrefs-COAkXY90.js">
+    <link rel="modulepreload" crossorigin href="/colosseum-fpt/assets/uiAnchor-COhvkbep.js">
+    <link rel="modulepreload" crossorigin href="/colosseum-fpt/assets/eventVisuals-CNl7mBsX.js">
+    <link rel="modulepreload" crossorigin href="/colosseum-fpt/assets/preload-helper-KD1WChJp.js">
+    <link rel="modulepreload" crossorigin href="/colosseum-fpt/assets/sfx-DPd2zi1X.js">
+    <link rel="modulepreload" crossorigin href="/colosseum-fpt/assets/TextInput-KfJkrW2W.js">
+    <link rel="modulepreload" crossorigin href="/colosseum-fpt/assets/splashes-Bz4uisVN.js">
+    <link rel="modulepreload" crossorigin href="/colosseum-fpt/assets/Art-WypSK3FX.js">
+    <link rel="modulepreload" crossorigin href="/colosseum-fpt/assets/SiteCells-BuIPD649.js">
+    <link rel="modulepreload" crossorigin href="/colosseum-fpt/assets/taleBuildings-CL3H9GNr.js">
+    <link rel="modulepreload" crossorigin href="/colosseum-fpt/assets/taleProps-AYA9j4JQ.js">
+    <link rel="modulepreload" crossorigin href="/colosseum-fpt/assets/Skills-Us_h2duK.js">
+    <link rel="modulepreload" crossorigin href="/colosseum-fpt/assets/ProgressionSystem-DXLDGcgJ.js">
+    <link rel="modulepreload" crossorigin href="/colosseum-fpt/assets/combatStyles-D5TVLRv4.js">
+    <link rel="modulepreload" crossorigin href="/colosseum-fpt/assets/behaviors-Cq8z7-SX.js">
+    <link rel="modulepreload" crossorigin href="/colosseum-fpt/assets/ObjectPool-CKlA1NPm.js">
+    <link rel="modulepreload" crossorigin href="/colosseum-fpt/assets/pipeline-CGTJIFVl.js">
+    <link rel="modulepreload" crossorigin href="/colosseum-fpt/assets/pathLooks-BZh76i5A.js">
+    <link rel="modulepreload" crossorigin href="/colosseum-fpt/assets/ComboSystem-CXxZ5hV7.js">
+    <link rel="modulepreload" crossorigin href="/colosseum-fpt/assets/threats-B2ngbhSS.js">
+    <link rel="modulepreload" crossorigin href="/colosseum-fpt/assets/gore-CVQEGdA-.js">
+    <link rel="modulepreload" crossorigin href="/colosseum-fpt/assets/LoadProgress-BD7XMZm1.js">
+    <link rel="modulepreload" crossorigin href="/colosseum-fpt/assets/ru-DY1o-R4R.js">
+    <link rel="modulepreload" crossorigin href="/colosseum-fpt/assets/worldPlan-DQWuvdCz.js">
+    <link rel="stylesheet" crossorigin href="/colosseum-fpt/assets/main-HjhsAEx_.css">
+    <link rel="preload" as="font" type="font/ttf" href="/colosseum-fpt/fonts/Alegreya-VF.ttf" crossorigin="">
+    <link rel="preload" as="font" type="font/ttf" href="/colosseum-fpt/fonts/Forum-Regular.ttf" crossorigin="">
+  </head>
+  <body>
+    <div id="boot-splash" aria-hidden="true"><div class="boot-sun"></div><div class="boot-title">Colosseum: Feather, Platan, Thicket</div></div>
+    <div id="game"></div>
+  </body>
+</html>
