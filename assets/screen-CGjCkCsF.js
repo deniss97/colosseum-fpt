@@ -1,0 +1,1 @@
+import{rn as e}from"./balance-NB6QgFWZ.js";var t=0,n={get margin(){return t},get left(){return-t},get right(){return e.WIDTH+t},get width(){return e.WIDTH+t*2}};function r(t,n){if(!(t>0)||!(n>0))return e.WIDTH;let r=Math.floor(e.HEIGHT*t/n/2);return Math.min(e.MAX_WIDTH,Math.max(e.WIDTH,r*2))}function i(n){t=(n-e.WIDTH)/2}export{r as n,i as r,n as t};

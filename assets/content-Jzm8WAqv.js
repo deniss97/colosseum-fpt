@@ -1,0 +1,1 @@
+import{t as e}from"./content-B0Ypk2yr.js";export{e as content};
