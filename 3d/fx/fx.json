@@ -49,11 +49,11 @@
     "source": "Poison"
   },
   "slash": {
-    "cols": 3,
+    "cols": 4,
     "rows": 3,
-    "frames": 9,
+    "frames": 12,
     "dur": 0.36,
-    "source": "Colosseum Slash"
+    "source": "_utils/art/afx/slash.py"
   },
   "blood": {
     "cols": 3,
@@ -138,5 +138,12 @@
     "frames": 16,
     "dur": 1.6,
     "source": "Colosseum Fog Lift"
+  },
+  "claw": {
+    "cols": 3,
+    "rows": 3,
+    "frames": 9,
+    "dur": 0.4,
+    "source": "_utils/art/afx/claw.py"
   }
 }

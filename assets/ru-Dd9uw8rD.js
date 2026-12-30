@@ -1,0 +1,1 @@
+import{t as e}from"./ru-CM7hwH3d.js";export{e as ru};

@@ -1,0 +1,1 @@
+import{i as e,t}from"./prefetch3d-Dis8FVOJ.js";export{t as dropPrefetched,e as preload3d};
